@@ -3,7 +3,7 @@
 ## Team Roles And Contact Details: Team 4
 
 1. Alagu Murugappan Ramanathan -300765029 | **Customer and Developer** | alagumurugappan@gmail.com 
-2. Srinivasa Rao Chatla - 300718283 | **Developer**
+2. Srinivasa Rao Chatala - 300718283 | **Developer**
 3. Evlyn Maria -  300777789 | **Developer**
 4. Vanglirajan kalimuthu - 300772386 | **Developer**
 5. Jasmeet Kaur Seghal  - 300772520 | **Developer**
