@@ -7,5 +7,5 @@ October 5th ->
 * Evlyn -> Not Present / Reason: Has Assignments  
 * Imraan -> Not Present / Reason: Has Class   
 
-Jasmeet - Clear with all her doubts
+Jasmeet - Clear with all her doubts  
 Shivani - Clear with all her doubts and almost done with her tasks with the help of Sri.
