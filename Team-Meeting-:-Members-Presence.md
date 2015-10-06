@@ -8,4 +8,4 @@ October 5th ->
 * Imraan -> Not Present / Reason: Has Class/ Told he will come 30 minutes late---> Did not show up   
 
 Jasmeet - Clear with all her doubts  
-Shivani - Clear with all her doubts and almost done with her tasks with the help of Sri.
+Shivani - Clear with all her doubts and almost done with her tasks
