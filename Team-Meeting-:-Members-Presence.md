@@ -9,3 +9,10 @@ October 5th ->
 
 Jasmeet - Clear with all her doubts  
 Shivani - Clear with all her doubts and almost done with her tasks
+
+October 8th ->  
+* Alagu, Kulbir, Sri, Vangli, Jasmeet, Shivani -> Present  
+* Evlyn -> Not Present  
+* Imraan -> Not Present / Reason :Did not Show up
+
+Everyone clear with their tasks, Possibility of opening new story next week. 
